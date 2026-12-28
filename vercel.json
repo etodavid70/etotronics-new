@@ -1,0 +1,17 @@
+
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "etotronics-new\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://etotronic.com/:path*",
+      "permanent": true
+    }
+  ]
+}
