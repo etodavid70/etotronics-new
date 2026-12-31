@@ -1,11 +1,11 @@
 export default function Logo() {
   return (
-    <span className="logo" aria-label="etotronics">
-      etotr
-      <svg viewBox="0 0 24 24" fill="none" strokeWidth="3.2" strokeLinecap="round" aria-hidden="true">
-        <path d="M12 3v8" /><path d="M6.3 6.8a8 8 0 1 0 11.4 0" />
+    <span className="logo">
+      <svg className="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <rect width="40" height="40" rx="12" fill="currentColor" />
+        <path d="M10 13h20l-3.5 4H10zm0 6h15l-3.5 4H10zm0 6h10l-3.5 4H10z" fill="white" />
       </svg>
-      <span className="y">nics</span>
+      <span>etrotronic<span className="logo-dot">.</span></span>
     </span>
   )
 }
