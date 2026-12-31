@@ -10,8 +10,8 @@ export default function App() {
     <Header />
     <main id="top"><Hero /><Services /><Clients /><About /><Contact /></main>
     <footer><div className="wrap footer-content">
-      <a href="#top" aria-label="etrotronic home"><Logo /></a>
-      <span>© {new Date().getFullYear()} etrotronic. All rights reserved.</span>
+      <a href="#top" aria-label="etotronic home"><Logo /></a>
+      <span>© {new Date().getFullYear()} etotronic. All rights reserved.</span>
       <a href="#top">Back to top ↑</a>
     </div></footer>
   </>

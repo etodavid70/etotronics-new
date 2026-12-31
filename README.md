@@ -1,6 +1,6 @@
-# etrotronic website
+# etotronic website
 
-A responsive React and Vite website for the etrotronic digital product studio.
+A responsive React and Vite website for the etotronic digital product studio.
 
 ## Run locally
 

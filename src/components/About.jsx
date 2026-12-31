@@ -8,7 +8,7 @@ export default function About() {
           <div>
             <p className="eyebrow">03 / About us</p>
             <h2>Engineering with your business in mind.</h2>
-            <p className="body-copy">etrotronic is a software engineering team focused on solving practical business challenges. We bring product thinking and technical expertise together to create systems that are easy to use and built to last.</p>
+            <p className="body-copy">etotronic is a software engineering team focused on solving practical business challenges. We bring product thinking and technical expertise together to create systems that are easy to use and built to last.</p>
             <ul className="about-points">{ABOUT_POINTS.map(([a, b]) => <li key={a}><strong>{a}</strong><span>{b}</span></li>)}</ul>
           </div>
         </div>

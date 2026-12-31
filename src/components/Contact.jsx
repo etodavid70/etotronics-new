@@ -19,7 +19,7 @@ export default function Contact() {
           <div className="contact-links">
             <a href={`https://wa.me/${PHONE.replace('+', '')}`}><small>Call / WhatsApp</small>{PHONE}</a>
             <a href={`mailto:${EMAIL}`}><small>Email</small>{EMAIL}</a>
-            <a href={FACEBOOK.url} target="_blank" rel="noopener noreferrer"><small>Facebook</small>{FACEBOOK.handle} ↗</a>
+            <a href={FACEBOOK.url} target="_blank" rel="noopener noreferrer"><small>Facebook</small>Visit our Facebook page ↗</a>
           </div>
         </div>
         <form className="contact-form" onSubmit={send}>
